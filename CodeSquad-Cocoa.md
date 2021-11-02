@@ -1,7 +1,6 @@
 **코드스쿼드 코코아 학습 일지** 주절주절
 ***
-### Week1
-> 1주차!!
+##  Week1
 ###  Day1
 
 Java, intelliJ, Git, Github 다 처음해보는거라 멘붕이었다.
