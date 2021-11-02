@@ -2,7 +2,7 @@
 ***
 ## Day1
 
-Java, intelliJ, Git, Github. 다 처음해보는거라 멘붕이었다.
+Java, intelliJ, Git, Github. 다 처음해보는거라 멘붕이었다.(/n)
 문제풀이는 구구단만 겨우 완성했다.
 험난한 여정이 예상된다.
 
