@@ -17,4 +17,4 @@ Java, intelliJ, Git, Github 다 처음해보는거라 멘붕이었다.
 ***
 ## Day2
 
-Github wiki 사용법을 이제 조금 알게 되었다.
+Github wiki 사용법을 이제 조금 알게 되었다. 망망대해에서 드디어 먹을 수 있는 미역 한줄기 찾은 느낌.
