@@ -1,1 +1,1 @@
-<h1>Welcome to the JavaTheHut wiki!</h1>
+<h1>[#java](#java)Welcome to the JavaTheHut wiki!</h1>
