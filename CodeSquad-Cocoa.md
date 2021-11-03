@@ -17,7 +17,6 @@ Ctrl + d : 선택된 코드를 바로 아래에 복붙.
 Ctrl + Alt + L : 코드 재정렬  
  Alt + Shift + 마우스 선택 : 입력 커서 다중 선택   
 
-
 * Day2 수업
 
 void는 리턴 타입이 없다는 뜻
@@ -56,3 +55,8 @@ Wiki와 Readme를 잘 활용하고 싶어서 마크다운 문법도 공부를 �
 Day1 때 밀린 미션을 조금은 해놨지만, 당장은 문제 푸는 것보다 모르는걸 배우는 거에 우선 순위를 두려고 한다. 
 
 - [ ] (마크다운 wiki 페이지 만들기)  
+
+*  **Day3**
+
+meatsby가 공유해준 링크(안겹치게 랜덤 뽑기) :https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=roboholic84&logNo=220863333925  
+> 몸이 안좋아서 집중을 너무 못했다. 내일 밀린걸 마저 해봐야겠다
