@@ -60,3 +60,5 @@ Day1 때 밀린 미션을 조금은 해놨지만, 당장은 문제 푸는 것보
 
 meatsby가 공유해준 링크(안겹치게 랜덤 뽑기) :https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=roboholic84&logNo=220863333925  
 > 몸이 안좋아서 집중을 너무 못했다. 내일 밀린걸 마저 해봐야겠다
+
+Jhin이 공유해준 자신의 블로그 https://javamyhand.tistory.com/5
