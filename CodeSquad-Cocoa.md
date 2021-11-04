@@ -73,10 +73,10 @@ Day1 때 밀린 미션을 조금은 해놨지만, 당장은 문제 푸는 것보
         return members.subList(0, number);
     }
 ```
-primitive: boolean, byte, short, char, int, long, float, double
-객체: 그 외 나머지 다, 클래스의 인스턴스, 배열, String
+primitive: boolean, byte, short, char, int, long, float, double  
+객체: 그 외 나머지 다, 클래스의 인스턴스, 배열, String  
 
-힙, 스택 등 메모리 구조를 기반으로 call by value와 call by reference 차이를 이해하자.
+힙, 스택 등 메모리 구조를 기반으로 call by value와 call by reference 차이를 이해하자.  
 @노리가 알려준 https://jeong-pro.tistory.com/148 참고
 
 
