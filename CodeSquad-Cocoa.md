@@ -15,7 +15,8 @@ Github wiki 사용법을 이제 조금 알게 되었다. 망망대해에서 드�
 Alt+4  : run window <-> editor 간 키보드커서 이동  
 Ctrl + d : 선택된 코드를 바로 아래에 복붙.  
 Ctrl + Alt + L : 코드 재정렬  
- Alt + Shift + 마우스 선택 : 입력 커서 다중 선택   
+Alt + Shift + 마우스 선택 : 입력 커서 다중 선택   
+Shift + F6 : 같은 변수 한꺼번에 수정
 
 * Day2 수업
 
@@ -58,7 +59,25 @@ Day1 때 밀린 미션을 조금은 해놨지만, 당장은 문제 푸는 것보
 
 *  **Day3**
 
-meatsby가 공유해준 링크(안겹치게 랜덤 뽑기) :https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=roboholic84&logNo=220863333925  
+@meatsby가 공유해준 링크(안겹치게 랜덤 뽑기) :https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=roboholic84&logNo=220863333925  
 > 몸이 안좋아서 집중을 너무 못했다. 내일 밀린걸 마저 해봐야겠다
 
-Jhin이 공유해준 자신의 블로그 https://javamyhand.tistory.com/5
+@Jhin이 공유해준 자신의 블로그 https://javamyhand.tistory.com/5
+
+*  **Day4**
+
+아래는 @Jun이 알려준 코드. 랜덤 이름 뽑기 만들 때 사용하였는데 자세히 더 공부해보자 
+```java 
+ public static List<String> getNames(int number) {
+        Collections.shuffle(members);
+        return members.subList(0, number);
+    }
+```
+primitive: boolean, byte, short, char, int, long, float, double
+객체: 그 외 나머지 다, 클래스의 인스턴스, 배열, String
+
+힙, 스택 등 메모리 구조를 기반으로 call by value와 call by reference 차이를 이해하자.
+@노리가 알려준 https://jeong-pro.tistory.com/148 참고
+
+
+
