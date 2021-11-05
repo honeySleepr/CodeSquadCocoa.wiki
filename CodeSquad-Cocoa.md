@@ -81,6 +81,7 @@ primitive: boolean, byte, short, char, int, long, float, double
 
 *  **Day4**  
 ```
-.charAt(i) 
+String num2 = sc.next();
+num2.charAt(i)-'0';
 ```
 문자열에서 i 자리의 문자를 반환
