@@ -79,5 +79,8 @@ primitive: boolean, byte, short, char, int, long, float, double
 힙, 스택 등 메모리 구조를 기반으로 call by value와 call by reference 차이를 이해하자.  
 @노리가 알려준 https://jeong-pro.tistory.com/148 참고
 
-
-
+*  **Day4**  
+```
+.charAt(i) 
+```
+문자열에서 i 자리의 문자를 반환
