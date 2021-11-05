@@ -79,7 +79,7 @@ primitive: boolean, byte, short, char, int, long, float, double
 힙, 스택 등 메모리 구조를 기반으로 call by value와 call by reference 차이를 이해하자.  
 @노리가 알려준 https://jeong-pro.tistory.com/148 참고
 
-*  **Day4**  
+*  **Day5**  
 ```
 String num2 = sc.next();
 num2.charAt(i)-'0';
