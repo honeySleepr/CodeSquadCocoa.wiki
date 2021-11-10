@@ -21,34 +21,61 @@
 
 ### Git CLI 
 
-* ls -al : 현재 디렉토리의 파일/폴더 확인  
-* cd {경로} : 해당 경로로 이동  
-* cd .. : 직전 경로로 돌아감  
-* git log : commit log 확인 (--graph : 그림으로 tree 보여줌)  
-* git reflog : 한줄로 정리된 commit log 확인  
-* git status : add(Staged) 내역 확인  
-* git diff : stage 되지 않은 변경사항과 HEAD를 비교하여 보여줌  
-* git show {커밋 id} : 해당 Commit의 Log와 변경사항을 보여줌(id 입력 안하면 가장 최근 커밋과 비교)   
+* ls -al   
+현재 디렉토리의 파일/폴더 확인  
+* cd {경로}   
+해당 경로로 이동  
+* cd ..   
+직전 경로로 돌아감  
+* git log    
+commit log 확인 (--graph : 그림으로 tree 보여줌)  
+
+* git reflog   
+한줄로 정리된 commit log 확인  
+
+* git status   
+add(Staged) 내역 확인  
+* git diff   
+stage 되지 않은 변경사항과 HEAD를 비교하여 보여줌  
+* git show {커밋 id}   
+해당 Commit의 Log와 변경사항을 보여줌(id 입력 안하면 가장 최근 커밋과 비교)   
 　  
-* git add {파일/폴더명} : 폴더 또는 파일을 Stage 시킨다.  
-* git add .  : 현재 위치한 폴더의 Unstage 파일 전부 Stage 시킨다   
-* git add -u : Untracked File을 제외한 수정/삭제된 파일만 Stage 시킨다.  
-* git restore . : add 하지 않은 worktree 내역의 수정 내역을 되돌린다.(이전 커밋 상태로 돌아감)   
-* git restore --staged . : add 를 취소 시키지만 수정 내역을 되돌리진 않는다. (git reset 과 같은 것 같다) >> 수정 하고 add 한  파일을 커밋하기 전에 이전 상태로 되돌리려면 git restore --staged .  한 후 git restore . 을 다시 해주면 된다.  
-* git reset --hard HEAD^ : 이전 커밋과 수정 내역을 전부 지우고 지정 커밋으로 돌아간다. (그냥 reset만 하면 커밋을 지우고 이전 커밋으로 돌아가는건 같지만 수정 내역은 지워지지 않고 working tree 에 그대로 남아있게 된다. 그래서 또 restore를 해줘야 하므로, 그냥 --hard 를 쓰자) HEAD^대신 HEAD~2(헤드보다 2개 이전 커밋) 또는 commit id 입력 가능  
- * git revert {commit id 또는HEAD^ 등등} : 해당 커밋을 무력화 시키는 새 커밋을 만든다.   
-* git rm --cached {파일명} : 실수로 add 하거나 원치않게 Track 된 파일을 Untrack 시킨다.(= Git 저장소에서만 파일을 삭제하고 디스크에는 파일을 그대로 둔다?)  
+* git add {파일/폴더명}   
+폴더 또는 파일을 Stage 시킨다.  
+* git add .    
+현재 위치한 폴더의 Unstage 파일 전부 Stage 시킨다   
+* git add -u   
+Untracked File을 제외한 수정/삭제된 파일만 Stage 시킨다.  
+* git restore .   
+add 하지 않은 worktree 내역의 수정 내역을 되돌린다.(이전 커밋 상태로 돌아감)   
+* git restore --staged .   
+add 를 취소 시키지만 수정 내역을 되돌리진 않는다. (git reset 과 같은 것 같다) >> 수정 하고 add 한  파일을 커밋하기 전에 이전 상태로 되돌리려면 git restore --staged .  한 후 git restore . 을 다시 해주면 된다.  
+* git reset --hard HEAD^   
+이전 커밋과 수정 내역을 전부 지우고 지정 커밋으로 돌아간다. (그냥 reset만 하면 커밋을 지우고 이전 커밋으로 돌아가는건 같지만 수정 내역은 지워지지 않고 working tree 에 그대로 남아있게 된다. 그래서 또 restore를 해줘야 하므로, 그냥 --hard 를 쓰자) HEAD^대신 HEAD~2(헤드보다 2개 이전 커밋) 또는 commit id 입력 가능  
+ * git revert {commit id 또는HEAD^ 등등}   
+해당 커밋을 무력화 시키는 새 커밋을 만든다.   
+* git rm --cached {파일명}   
+실수로 add 하거나 원치않게 Track 된 파일을 Untrack 시킨다.(= Git 저장소에서만 파일을 삭제하고 디스크에는 파일을 그대로 둔다?)  
 　  
 > **아래는 아직 정리가 안되었지만 안적어두면 나중에 또 찾게 될 것 같다**
- * git branch -a : 모든 branch 목록 보기
- * git branch -m {기존 Branch 이름} {새로운 Branch 이름} : branch 이름 바꾸기
- * git branch -d {삭제할 Branch 이름} : branch 삭제 
- * git checkout {이동할 브랜치 이름} : HEAD를 해당 브랜치로 이동
- * git remote add {원격 저장소 별칭} {원격 저장소 주소} : 현재 원격 저장소의 별칭을 origin으로 만들었던 것이었다!
- * git remote -v : git remote url 보기
- * git rebase {다른 브랜치명}: 현재 branch의 커밋들을 복사하여 {다른브랜치} 뒤에 재배치
- * git merge {다른 브랜치명}: {다른브랜치}의 커밋들을 현재 branch와 합친 새 커밋을 만든다(두 branch 에서 같은 파일, 같은 줄의 코드가 다를 경우 conflict 생겨서 둘중 하나 수정해줘야 merge 됨)
-* git branch -f main HEAD~3 : (강제로) main 브랜치를 HEAD에서 세번 뒤로 옮긴다.   
+ * git branch -a   
+모든 branch 목록 보기  
+ * git branch -m {기존 Branch 이름} {새로운 Branch 이름}   
+branch 이름 바꾸기  
+ * git branch -d {삭제할 Branch 이름}   
+branch 삭제  
+ * git checkout {이동할 브랜치 이름}   
+HEAD를 해당 브랜치로 이동  
+ * git remote add {원격 저장소 별칭} {원격 저장소 주소}   
+현재 원격 저장소의 별칭을 origin으로 만들었던 것이었다!  
+ * git remote -v   
+git remote url 보기  
+ * git rebase {다른 브랜치명}    
+현재 branch의 커밋들을 복사하여 {다른브랜치} 뒤에 재배치  
+ * git merge {다른 브랜치명}   
+{다른브랜치}의 커밋들을 현재 branch와 합친 새 커밋을 만든다(두 branch 에서 같은 파일, 같은 줄의 코드가 다를 경우 conflict 생겨서 둘중 하나 수정해줘야 merge 됨)  
+* git branch -f main HEAD~3    
+(강제로) main 브랜치를 HEAD에서 세번 뒤로 옮긴다.     
 　  
  > 기타  
 
