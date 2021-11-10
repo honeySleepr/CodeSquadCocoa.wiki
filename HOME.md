@@ -98,7 +98,9 @@ Staged : 변동 사항이 add 되어 저장된 상태. Commit 준비 완료
 
 * Bash 에서 (END) 뜨면서 입력 안될땐 q 누르면 됨
 
-* git config --global core.editor "vim" :  git commit 입력하면 vim editor가 뜨도록 바꿨다(고마워요 @David)  (여러 줄의 상세 커밋을 작성하기 위해) - vim 에서 커밋 다 입력 후 ESC 를 누르고 :wq 를 치고 엔터하면 커밋 완성!
+* git config --global core.editor "vim" :  git commit 입력하면 vim editor가 뜨도록 바꿨다(고마워요 @David)  
+* 이제 git commit 만 입력하면 vim이 켜지면서 여러줄의 커밋을 작성할 수 있다. 
+  * 처음 vim 창에서 insert 키를 누르면 커밋을 입력할 수 있다. 다 입력 후 ESC 를 누르고 :wq 치고 엔터하면 커밋 완성!
 
 
 ***
