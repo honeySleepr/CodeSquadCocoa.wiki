@@ -27,6 +27,9 @@
 해당 경로로 이동  
 * cd ..   
 직전 경로로 돌아감  
+* touch {파일명}   
+파일 생성  
+
 * git log    
 commit log 확인 (--graph : 그림으로 tree 보여줌)  
 
