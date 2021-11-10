@@ -1,5 +1,13 @@
 **코드스쿼드 코코아 학습 일지** 주절주절
 ***
+
+## IntelliJ 기능/단축키
+Alt+4  : run window <-> editor 간 키보드커서 이동  
+Ctrl + d : 선택된 코드를 바로 아래에 복붙.  
+Ctrl + Alt + L : 코드 재정렬  
+Alt + Shift + 마우스 선택 : 입력 커서 다중 선택   
+Shift + F6 : 같은 변수 한꺼번에 수정
+
 ##  Week1
 * **Day1**
 
@@ -11,14 +19,7 @@
 
 Github wiki 사용법을 이제 조금 알게 되었다. 망망대해에서 드디어 미역 한줄기라도 찾은 느낌.   
 
-틈틈이 알게된 intelliJ 단축키  
-Alt+4  : run window <-> editor 간 키보드커서 이동  
-Ctrl + d : 선택된 코드를 바로 아래에 복붙.  
-Ctrl + Alt + L : 코드 재정렬  
-Alt + Shift + 마우스 선택 : 입력 커서 다중 선택   
-Shift + F6 : 같은 변수 한꺼번에 수정
-
-* Day2 수업
+* 수업 
 
 void는 리턴 타입이 없다는 뜻
 
@@ -60,9 +61,10 @@ Day1 때 밀린 미션을 조금은 해놨지만, 당장은 문제 푸는 것보
 *  **Day3**
 
 @meatsby가 공유해준 링크(안겹치게 랜덤 뽑기) :https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=roboholic84&logNo=220863333925  
-> 몸이 안좋아서 집중을 너무 못했다. 내일 밀린걸 마저 해봐야겠다
 
 @Jhin이 공유해준 자신의 블로그 https://javamyhand.tistory.com/5
+
+> 몸이 안좋아서 집중을 너무 못했다. 내일 밀린걸 마저 해봐야겠다
 
 *  **Day4**
 
@@ -84,4 +86,6 @@ primitive: boolean, byte, short, char, int, long, float, double
 String num2 = sc.next();
 num2.charAt(i)-'0';
 ```
-문자열에서 i 자리의 문자를 반환
+문자열에서 i 자리의 문자를 반환  
+
+> 
