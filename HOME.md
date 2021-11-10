@@ -4,7 +4,7 @@
   
 ---
 
-## IntelliJ 
+###  IntelliJ 
 *  Alt+4  : run window <-> editor 간 키보드커서 이동  
 * Ctrl + d : 선택된 코드를 바로 아래에 복붙.  
 * Ctrl + Alt + L : 코드 재정렬  
@@ -19,8 +19,7 @@
 ![ㅇㅇㅇㅇㅇ](https://user-images.githubusercontent.com/92678400/141041629-039a84ac-8b35-4f12-8a7e-2f8105378596.PNG)
 
 ***
-
-##  Git CLI 
+### Git CLI 
 
 * ls -al : 현재 디렉토리의 파일/폴더 확인  
 * cd {경로} : 해당 경로로 이동  
