@@ -1,8 +1,10 @@
- **[코드스쿼드 코코아 학습일지](https://github.com/honeySleepr/CodeSquadCocoa/wiki/CodeSquad-Cocoa)**
+  
+  
+   **[코드스쿼드 코코아 학습일지](https://github.com/honeySleepr/CodeSquadCocoa/wiki/CodeSquad-Cocoa)**
+  
+---
 
-***
-
-### IntelliJ 
+## IntelliJ 
 *  Alt+4  : run window <-> editor 간 키보드커서 이동  
 * Ctrl + d : 선택된 코드를 바로 아래에 복붙.  
 * Ctrl + Alt + L : 코드 재정렬  
@@ -16,7 +18,9 @@
 
 ![ㅇㅇㅇㅇㅇ](https://user-images.githubusercontent.com/92678400/141041629-039a84ac-8b35-4f12-8a7e-2f8105378596.PNG)
 
-### Git CLI 
+***
+
+##  Git CLI 
 
 * ls -al : 현재 디렉토리의 파일/폴더 확인  
 * cd {경로} : 해당 경로로 이동  
@@ -68,3 +72,6 @@
 * Bash 에서 (END) 뜨면서 입력 안될땐 q 누르면 됨
 
 * git config --global core.editor "vim" :  git commit 입력하면 vim editor가 뜨도록 바꿨다(고마워요 @David)  (여러 줄의 상세 커밋을 작성하기 위해) - vim 에서 커밋 다 입력 후 ESC 를 누르고 :wq 를 치고 엔터하면 커밋 완성!
+
+
+***
