@@ -104,3 +104,11 @@ Staged : 변동 사항이 add 되어 저장된 상태. Commit 준비 완료
 
 
 ***
+
+### 마크업 문법 
+
+정리를 한번 해볼까! 
+* [체크박스](https://jihyehwang09.github.io/2019/05/06/TIL-2019-05-06/)  
+https://heropy.blog/2017/09/30/markdown/  
+https://theorydb.github.io/envops/2019/05/22/envops-blog-how-to-use-md/#markdown-%EB%AC%B8%EB%B2%951%EB%B0%98%EB%93%9C%EC%8B%9C-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%98%EB%8A%94  
+글자 크기 수정이 원래 안되나?  
