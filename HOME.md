@@ -4,6 +4,7 @@
 ---  
 
 ###  IntelliJ 
+* F2 : 오류나 수정이 필요한 부분으로 바로 이동
 *  Alt+4  : run window <-> editor 간 키보드커서 이동  
 * Ctrl + d : 선택된 코드를 바로 아래에 복붙.  
 * Ctrl + Alt + L : 코드 재정렬  
