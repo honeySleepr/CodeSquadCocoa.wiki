@@ -22,6 +22,8 @@
 
 ### Git CLI 
 
+깃 브랜칭을 연습해볼 수 있는 사이트.. 최고다bb..  https://learngitbranching.js.org/?locale=ko
+
 * ls -al   
 현재 디렉토리의 파일/폴더 확인  
 * cd {경로}   
