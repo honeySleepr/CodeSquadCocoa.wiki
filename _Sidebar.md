@@ -1,1 +1,0 @@
-[Week1](https://github.com/honeySleepr/CodeSquad/wiki/CodeSquad-Cocoa#week1)
