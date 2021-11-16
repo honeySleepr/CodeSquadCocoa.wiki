@@ -5,13 +5,13 @@
 ***
 
 ##  Week1
-* **Day1**
+**Day1**
 
 > Java, intelliJ, Git, Github 다 처음해보는거라 멘붕이었다.   
 어디서부터 시작할지를 몰라서 여기저기 방황하느라 문제풀이는 건들지도 못하다가 
 막판에 구구단만 겨우 완성했다. 험난한 여정이 될 것 같다.
  
-*  **Day2**
+**Day2**
 
 Github wiki 사용법을 이제 조금 알게 되었다. 망망대해에서 드디어 미역 한줄기라도 찾은 느낌.   
 
@@ -22,15 +22,14 @@ Day1 때 밀린 미션을 조금은 해놨지만, 당장은 문제 푸는 것보
 
 - [ ] (마크다운 wiki 페이지 만들기)  
 
-*  **Day3**
+**Day3**
 
 @meatsby가 공유해준 링크(안겹치게 랜덤 뽑기) :https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=roboholic84&logNo=220863333925  
 
 @Jhin이 공유해준 자신의 블로그 https://javamyhand.tistory.com/5
 
 > 몸이 안좋아서 집중을 너무 못했다. 코코아 첫날의 정신적 충격 때문인게 틀림없다. 내일 밀린걸 마저 해봐야겠다
-
-*  **Day4**
+**Day4**
 
 아래는 @Jun이 알려준 코드. 랜덤 이름 뽑기 만들 때 사용하였는데 자세히 더 공부해보자 
 ```java 
@@ -45,7 +44,7 @@ primitive: boolean, byte, short, char, int, long, float, double
 힙, 스택 등 메모리 구조를 기반으로 call by value와 call by reference 차이를 이해하자.  
 @노리가 알려준 https://jeong-pro.tistory.com/148 참고
 
-*  **Day5**  
+**Day5**  
 ```
 String num2 = sc.next();
 num2.charAt(i)-'0';
