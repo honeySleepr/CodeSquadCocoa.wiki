@@ -10,5 +10,23 @@ doskey hclock = cd Desktop/CodeSquad/src $t java cocoa.week3.Clock.HangulClock /
 ```
 2. regedit 들어가서 HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Command Processor 에 문자열 형식으로 AutoRun 추가하고 데이터값으로 위에서 만든 .cmd 파일 경로 입력(C:\Users\PC\Desktop\doskey.cmd)
 	
-(4)cmd 열어서 hclock 입력 하면 미리 만들어둔 HangulClock.class 바로 실행!
+3. cmd 열어서 hclock 입력 하면 미리 만들어둔 HangulClock.class 바로 실행!  
 
+---
+
+
+**.java 파일 컴파일 후 실행하기** 
+
+(1) .java 파일들이 있는 경로(week3/Clock)에 들어가서 입력  
+```
+javac HangulClock.java Table.java Clock.java -encoding utf-8
+```
+- 관련 파일 전부 같이 써주지 않으면 cannot find symbol 오류
+- 뒤에 -encoding utf-8 안붙여주면 한글 있을 경우 unmappable character 오류. 영구적으로 안뜨게 할 수 없나?
+
+(2) 소스파일 경로로 돌아와서(package의 부모 폴더>> C:\Users\PC\Desktop\CodeSquad\src) 
+```
+java cocoa.week3.Clock.HangulClock
+```	
+하면 실행된다.  
+(참조 갓오버플로우: https://stackoverflow.com/questions/17422662/opening-class-in-package-from-console-in-java)
