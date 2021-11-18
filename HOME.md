@@ -1,7 +1,4 @@
-　  
-   **[코드스쿼드 코코아 학습일지](https://github.com/honeySleepr/CodeSquadCocoa/wiki/CodeSquad-Cocoa)**
-  
----  
+
 
 ###  IntelliJ 
 * F2 : 오류나 수정이 필요한 부분으로 바로 이동
