@@ -85,7 +85,7 @@ Staged : 변동 사항이 add 되어 저장된 상태. Commit 준비 완료
 
 ***
 
-### .gitignore
+**.gitignore**
 
 * .gitignore 사용 전 git status 입력했을 때의 모습  
 이전 까진 파일을 지정해서 add 하거나 git add -u 를 사용했었다.  
