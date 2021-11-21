@@ -84,3 +84,17 @@ Staged : 변동 사항이 add 되어 저장된 상태. Commit 준비 완료
 
 
 ***
+
+### .gitignore
+
+* .gitignore 사용 전 git status 입력했을 때의 모습  
+이전 까진 파일을 지정해서 add 하거나 git add -u 를 사용했었다.  
+
+![image](https://user-images.githubusercontent.com/92678400/142769330-0e58d2f0-4908-4ad5-87e8-7206df729c96.png)  
+
+
+
+* .gitignore 사용 후  
+쓸데없는 파일들은 자동으로 제외돼서 편하다. 이제는 git add . 쓰면 되겠다
+
+![image](https://user-images.githubusercontent.com/92678400/142770138-2a2bb128-0013-44f2-8a61-aa146873908a.png)
