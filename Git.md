@@ -39,7 +39,8 @@ add 를 취소 시키지만 수정 내역을 되돌리진 않는다. (git reset 
 해당 커밋을 무력화 시키는 새 커밋을 만든다.   
 * git rm --cached {파일명}   
 실수로 add 하거나 원치않게 Track 된 파일을 Untrack 시킨다.(= Git 저장소에서만 파일을 삭제하고 디스크에는 파일을 그대로 둔다?)  
-　  
+*  git remote rename origin(바꾸기전 별칭) algorithm(신규 별칭)　  
+
 > **아래는 아직 정리가 안되었지만 안적어두면 나중에 또 찾게 될 것 같다**
  * git branch -a   
 모든 branch 목록 보기  
