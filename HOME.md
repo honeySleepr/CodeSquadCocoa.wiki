@@ -10,7 +10,7 @@
 * Alt + Inset (또는 소스 화면에서 우측 마우스 > Generate) : getNumber() 같은 메서드를 빠르게 만들 수 있다.  
 * Ctrl + r : 검색 및 바꾸기
 * Ctrl + Shift + r : 모든 파일에서 검색 및 바꾸기
-* Ctrl + Shift + t : Surround with if, for, etc.
+* Ctrl + Alt + t : Surround with if, for, etc.
 
 
 **디버깅 기능** :  main 메소드의 시작 줄과 끝 줄 좌측에 마우스로 클릭하면  
