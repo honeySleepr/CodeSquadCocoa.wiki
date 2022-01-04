@@ -20,6 +20,8 @@ commit log 확인 (--graph : 그림으로 tree 보여줌)
 add(Staged) 내역 확인  
 * git diff   
 stage 되지 않은 변경사항과 HEAD를 비교하여 보여줌  
+* git diff --staged
+stage 된 변경사항과 HEAD를 비교하여 보여줌⭐️
 * git show {커밋 id}   
 해당 Commit의 Log와 변경사항을 보여줌(id 입력 안하면 가장 최근 커밋과 비교)   
 　  
